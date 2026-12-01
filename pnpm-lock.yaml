@@ -15,8 +15,8 @@ importers:
         specifier: 1.0.0-alpha.24
         version: 1.0.0-alpha.24
       '@fluentui/web-components':
-        specifier: 3.2.1
-        version: 3.2.1(@microsoft/fast-element@3.1.4)(@microsoft/focusgroup-polyfill@1.6.0)
+        specifier: 3.2.5
+        version: 3.2.5(@microsoft/fast-element@3.1.4)(@microsoft/focusgroup-polyfill@1.6.0)
       '@microsoft/fast-element':
         specifier: 3.1.4
         version: 3.1.4
@@ -372,8 +372,11 @@ packages:
   '@fluentui/tokens@1.0.0-alpha.24':
     resolution: {integrity: sha512-YrjGQfnxBR+9o8wXyTflON3Ohsv7OrZWYLVRU+7RaiFO1gcu36iDm3WjudlVmYuWRLDO0Gmxotm6RQNhbZuEQQ==}
 
-  '@fluentui/web-components@3.2.1':
-    resolution: {integrity: sha512-IEJgx68fATpxCpvd1T99mQpQ6XrlOeJVatzgXhezAwvZeRu9qaIuCz2E2vanVECQvWnGbvhxNSh+oGtL4+Chsw==}
+  '@fluentui/tokens@1.0.0-alpha.25':
+    resolution: {integrity: sha512-4CiBaJELy/aJV0Gjkw9kZwd4fmUnm5jyvYrTbngHmT31vCMcSZ9gcm1yzJUc5/QtIZ4rEXctXJ4cXE+EQxQxZw==}
+
+  '@fluentui/web-components@3.2.5':
+    resolution: {integrity: sha512-dVGXzh6jacWylbyh1btHVNYKb6acuYNzH1aAPKiK/XJmVkzg26KB2YroG07Yy9ujjbrffxuZ7AHGFir6HAiAhA==}
     engines: {node: ^22.0.0 || ^24.0.0 || ^26.0.0}
     peerDependencies:
       '@microsoft/fast-element': ^3.0.0
@@ -1537,9 +1540,13 @@ snapshots:
     dependencies:
       '@swc/helpers': 0.5.24
 
-  '@fluentui/web-components@3.2.1(@microsoft/fast-element@3.1.4)(@microsoft/focusgroup-polyfill@1.6.0)':
+  '@fluentui/tokens@1.0.0-alpha.25':
     dependencies:
-      '@fluentui/tokens': 1.0.0-alpha.24
+      '@swc/helpers': 0.5.24
+
+  '@fluentui/web-components@3.2.5(@microsoft/fast-element@3.1.4)(@microsoft/focusgroup-polyfill@1.6.0)':
+    dependencies:
+      '@fluentui/tokens': 1.0.0-alpha.25
       '@microsoft/fast-element': 3.1.4
       '@microsoft/focusgroup-polyfill': 1.6.0
       tslib: 2.9.1
